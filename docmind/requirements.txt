@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+sentence-transformers
+chromadb  # Optional fallback if Endee has issues, but we aim for Endee
+# endee
+git+https://github.com/EndeeLabs/endee.git
+python-multipart
+requests
